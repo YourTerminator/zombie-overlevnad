@@ -1,6 +1,7 @@
-# Zombie-överlevnad
+# DÖDA ZONEN
 
-3D-zombiespel i webbläsaren (Three.js). Överlev vågor av zombies.
+Överlevnadsspel i 3D (Three.js) inspirerat av State of Decay 2. Inga vågor: dag/natt-cykel, bas med uppgraderingar, överlevare, plundring av hus och uppdrag (förnödenheter, rädda överlevare, rensa zombiebon, hämta paket).
 
-Kör lokalt: `npm install && npm start`, öppna http://localhost:3000.
-Deploy: Render (se `render.yaml`).
+Kontroller: WASD, mus, Shift springa, 1/2 pistol/batong, R ladda om, E interagera, H medicin.
+
+Kör: `npm install && npm start` (Render: se render.yaml). Kräver Chrome/Edge på dator.
